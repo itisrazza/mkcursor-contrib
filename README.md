@@ -44,7 +44,7 @@ Pass `--mkcursor path/to/mkcursor` to use a build that isn't on your `PATH`. Com
 2. Copy the artwork unchanged where possible. When it has to be converted (for example, extracting images from `.cur` files), keep the originals in the folder too, so the conversion can be checked and redone.
 3. Write a `mkcursor.toml` with `name`, `author` and `license` filled in. Take hotspots from the upstream source (xcursorgen configs, `.cur` headers) rather than guessing, and say where they came from.
 4. Generate its `preview.png` with `scripts/preview.py`.
-5. Add a `README.md` linking the upstream source, naming the commit or release the files were taken from, and showing the preview.
+5. Add a `README.md` that opens with the set's name and a summary quoted from its source (with a link to where it's quoted from), then links the upstream source, names the commit or release the files were taken from, and shows the preview.
 6. Record the licence and copyright in [REUSE.toml](REUSE.toml), add the licence text to [LICENSES](LICENSES) if it's new, and check with `reuse lint`. Everything in the set's folder, including the files written for it, follows the set's licence.
 7. Add the set to the table above.
 
