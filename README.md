@@ -26,14 +26,27 @@ mkcursor --project na0miluv/windows-xp-hd build --output /tmp/windows-xp-hd
 
 `map` shows which cursor fills each platform's roles. `build` writes to `<project>/output` by default, so pass `--output` to keep built packs out of the repository.
 
+## Previews
+
+Each set's README shows `preview.png`: every cursor as mkcursor renders it for the web, at double size on a checkerboard, with its hotspot marked in red. It shows the 1x images because the web stylesheet only has a 1x hotspot. Animated cursors show their first frame, and cursors that only fill platform-specific roles aren't shown.
+
+Regenerate the previews after changing a set or mkcursor's rendering (needs Python and [Pillow](https://pypi.org/project/pillow/)):
+
+```sh
+scripts/preview.py posy/posy-white na0miluv/windows-xp-hd na0miluv/kde-classic-hd
+```
+
+Pass `--mkcursor path/to/mkcursor` to use a build that isn't on your `PATH`. Comparing the new previews with the old ones is a quick way to spot a change in rendering.
+
 ## Adding a set
 
 1. Put it in a folder named after its author, then the set: `<author>/<set>`.
 2. Copy the artwork unchanged where possible. When it has to be converted (for example, extracting images from `.cur` files), keep the originals in the folder too, so the conversion can be checked and redone.
 3. Write a `mkcursor.toml` with `name`, `author` and `license` filled in. Take hotspots from the upstream source (xcursorgen configs, `.cur` headers) rather than guessing, and say where they came from.
-4. Add a `README.md` linking the upstream source and naming the commit or release the files were taken from.
-5. Record the licence and copyright in [REUSE.toml](REUSE.toml), add the licence text to [LICENSES](LICENSES) if it's new, and check with `reuse lint`.
-6. Add the set to the table above.
+4. Generate its `preview.png` with `scripts/preview.py`.
+5. Add a `README.md` linking the upstream source, naming the commit or release the files were taken from, and showing the preview.
+6. Record the licence and copyright in [REUSE.toml](REUSE.toml), add the licence text to [LICENSES](LICENSES) if it's new, and check with `reuse lint`. Everything in the set's folder, including the files written for it, follows the set's licence.
+7. Add the set to the table above.
 
 Only add sets whose licence allows them to be redistributed and modified.
 
@@ -43,4 +56,4 @@ Each set keeps the licence its author released it under. The [REUSE](https://reu
 
 Some licences here, such as Posy's CC-BY-NC-4.0 and the GPL, don't suit mkcursor's MIT OR Apache-2.0 licence. Nothing from this repository should be bundled into mkcursor itself; mkcursor's tests may only read it as external data. Packs built from a set carry the set's licence, not mkcursor's.
 
-This repository's own notes and manifests are CC0-1.0.
+Everything in a set's folder follows the set's licence: its artwork, and also the `mkcursor.toml`, README and preview written for it, since they describe or reproduce the artwork. The rest of the repository (this README, `REUSE.toml` and `scripts/`) is CC0-1.0.
