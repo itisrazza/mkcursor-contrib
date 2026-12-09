@@ -1,0 +1,33 @@
+version = 1
+SPDX-PackageName = "mkcursor-contrib"
+SPDX-PackageDownloadLocation = "https://github.com/itisrazza/mkcursor-contrib"
+
+# Notes, manifests and configuration written for this repository.
+[[annotations]]
+path = ["README.md", "REUSE.toml", ".gitignore", "**/README.md", "**/mkcursor.toml"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Rareș Nistor"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Posy's Cursor, from http://www.michieldb.nl/other/cursors
+[[annotations]]
+path = "posy/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2018-2026 Michiel de Boer (Posy)"
+SPDX-License-Identifier = "CC-BY-NC-4.0"
+
+# Modern XP cursors, vendored from
+# https://github.com/na0miluv/modernXP-cursor-theme at daaff8f5b0095900b45baf88d230dfc4430bf342
+[[annotations]]
+path = "na0miluv/windows-xp-hd/*.svg"
+precedence = "override"
+SPDX-FileCopyrightText = ["2025 Naomi (na0miluv)", "2025 nlburgin"]
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+# KDE Classic cursors, vendored from
+# https://github.com/na0miluv/kde-classic-cursors at 5806506fca21640de7f522050a598e6766b0b38d
+[[annotations]]
+path = "na0miluv/kde-classic-hd/*.svg"
+precedence = "override"
+SPDX-FileCopyrightText = ["2023 AlexyBot (na0miluv)", "2023 Marco Rebhan"]
+SPDX-License-Identifier = "CC0-1.0"

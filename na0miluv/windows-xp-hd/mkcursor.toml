@@ -1,0 +1,153 @@
+name = "Modern XP"
+author = "Naomi (na0miluv)"
+license = "GPL-3.0-or-later"
+
+[cursors.default]
+hotspot = [3, 4]
+
+[cursors.context-menu]
+hotspot = [1, 2]
+
+[cursors.help]
+hotspot = [3, 4]
+
+[cursors.pointer]
+hotspot = [7, 3]
+
+[cursors.progress]
+hotspot = [3, 4]
+
+[cursors.wait]
+hotspot = [10, 13]
+
+[cursors.cell]
+hotspot = [7, 7]
+
+[cursors.crosshair]
+hotspot = [13, 13]
+
+[cursors.text]
+hotspot = [6, 10]
+
+[cursors.vertical-text]
+hotspot = [12, 10]
+
+[cursors.alias]
+hotspot = [1, 2]
+
+[cursors.copy]
+hotspot = [1, 2]
+
+[cursors.no-drop]
+hotspot = [13, 13]
+
+[cursors.not-allowed]
+hotspot = [13, 13]
+
+[cursors.all-scroll]
+hotspot = [13, 13]
+
+[cursors.col-resize]
+hotspot = [12, 14]
+
+[cursors.row-resize]
+hotspot = [12, 12]
+
+[cursors.zoom-in]
+hotspot = [10, 10]
+
+[cursors.zoom-out]
+hotspot = [10, 10]
+
+[cursors.bottom_left_corner]
+assign = "sw-resize"
+hotspot = [10, 10]
+
+[cursors.bottom_right_corner]
+assign = "se-resize"
+hotspot = [10, 10]
+
+[cursors.bottom_side]
+assign = "s-resize"
+hotspot = [12, 14]
+
+[cursors.top_left_corner]
+assign = "nw-resize"
+hotspot = [10, 10]
+
+[cursors.top_right_corner]
+assign = "ne-resize"
+hotspot = [10, 10]
+
+[cursors.top_side]
+assign = "n-resize"
+hotspot = [12, 14]
+
+[cursors.left_side]
+assign = "w-resize"
+hotspot = [12, 12]
+
+[cursors.right_side]
+assign = "e-resize"
+hotspot = [12, 12]
+
+[cursors.size_hor]
+assign = "ew-resize"
+hotspot = [12, 12]
+
+[cursors.size_ver]
+assign = "ns-resize"
+hotspot = [12, 14]
+
+[cursors.size_bdiag]
+assign = "nesw-resize"
+hotspot = [10, 10]
+
+[cursors.size_fdiag]
+assign = "nwse-resize"
+hotspot = [10, 10]
+
+[cursors.fleur]
+assign = "move"
+hotspot = [12, 12]
+
+[cursors.openhand]
+assign = "grab"
+hotspot = [12, 12]
+
+[cursors.dnd-move]
+assign = "grabbing"
+hotspot = [3, 4]
+
+[cursors.right_ptr]
+hotspot = [13, 5]
+platform.freedesktop = "right-ptr"
+
+[cursors.center-ptr]
+hotspot = [9, 5]
+platform.freedesktop = "center-ptr"
+
+[cursors.x-cursor]
+hotspot = [14, 14]
+platform.freedesktop = "x-cursor"
+
+[cursors.up-arrow]
+hotspot = [9, 5]
+platform.freedesktop = "up-arrow"
+platform.windows = "up-arrow"
+
+[cursors.down-arrow]
+hotspot = [9, 22]
+platform.freedesktop = "down-arrow"
+
+[cursors.left-arrow]
+hotspot = [4, 13]
+platform.freedesktop = "left-arrow"
+
+[cursors.right-arrow]
+hotspot = [21, 13]
+platform.freedesktop = "right-arrow"
+
+[cursors.handwriting]
+hotspot = [3, 3]
+platform.windows = "pen"
