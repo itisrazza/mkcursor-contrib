@@ -1,0 +1,253 @@
+version = 0
+name = "Posy's Cursor"
+author = "Michiel de Boer (Posy)"
+license = "CC-BY-NC-4.0"
+
+[cursors.default]
+hotspot = [0, 0]
+scales."1.5".hotspot = [0, 1]
+
+[cursors.help]
+hotspot = [0, 0]
+
+[cursors.progress]
+hotspot = [0, 0]
+frame-duration = 33
+frames = [
+  "progress/00.png",
+  "progress/01.png",
+  "progress/02.png",
+  "progress/03.png",
+  "progress/04.png",
+  "progress/05.png",
+  "progress/06.png",
+  "progress/07.png",
+  "progress/08.png",
+  "progress/09.png",
+  "progress/10.png",
+  "progress/11.png",
+  "progress/12.png",
+  "progress/13.png",
+  "progress/14.png",
+  "progress/15.png",
+  "progress/16.png",
+  "progress/17.png",
+  "progress/18.png",
+  "progress/19.png",
+  "progress/20.png",
+  "progress/21.png",
+  "progress/22.png",
+  "progress/23.png",
+  "progress/24.png",
+  "progress/25.png",
+  "progress/26.png",
+  "progress/27.png",
+  "progress/28.png",
+  "progress/29.png",
+  "progress/30.png",
+  "progress/31.png",
+  "progress/32.png",
+  "progress/33.png",
+  "progress/34.png",
+  "progress/35.png",
+  "progress/36.png",
+  "progress/37.png",
+  "progress/38.png",
+  "progress/39.png",
+  "progress/40.png",
+  "progress/41.png",
+  "progress/42.png",
+  "progress/43.png",
+  "progress/44.png",
+  "progress/45.png",
+  "progress/46.png",
+  "progress/47.png",
+  "progress/48.png",
+  "progress/49.png",
+  "progress/50.png",
+  "progress/51.png",
+  "progress/52.png",
+  "progress/53.png",
+  "progress/54.png",
+  "progress/55.png",
+  "progress/56.png",
+  "progress/57.png",
+  "progress/58.png",
+  "progress/59.png",
+  "progress/60.png",
+  "progress/61.png",
+  "progress/62.png",
+  "progress/63.png",
+  "progress/64.png",
+  "progress/65.png",
+  "progress/66.png",
+  "progress/67.png",
+  "progress/68.png",
+  "progress/69.png",
+  "progress/70.png",
+  "progress/71.png",
+  "progress/72.png",
+  "progress/73.png",
+  "progress/74.png",
+  "progress/75.png",
+  "progress/76.png",
+]
+
+[cursors.wait]
+hotspot = [6, 6]
+frame-duration = 33
+frames = [
+  "wait/00.png",
+  "wait/01.png",
+  "wait/02.png",
+  "wait/03.png",
+  "wait/04.png",
+  "wait/05.png",
+  "wait/06.png",
+  "wait/07.png",
+  "wait/08.png",
+  "wait/09.png",
+  "wait/10.png",
+  "wait/11.png",
+  "wait/12.png",
+  "wait/13.png",
+  "wait/14.png",
+  "wait/15.png",
+  "wait/16.png",
+  "wait/17.png",
+  "wait/18.png",
+  "wait/19.png",
+  "wait/20.png",
+  "wait/21.png",
+  "wait/22.png",
+  "wait/23.png",
+  "wait/24.png",
+  "wait/25.png",
+  "wait/26.png",
+  "wait/27.png",
+  "wait/28.png",
+  "wait/29.png",
+  "wait/30.png",
+  "wait/31.png",
+  "wait/32.png",
+  "wait/33.png",
+  "wait/34.png",
+  "wait/35.png",
+  "wait/36.png",
+  "wait/37.png",
+  "wait/38.png",
+  "wait/39.png",
+  "wait/40.png",
+  "wait/41.png",
+  "wait/42.png",
+  "wait/43.png",
+  "wait/44.png",
+  "wait/45.png",
+  "wait/46.png",
+  "wait/47.png",
+  "wait/48.png",
+  "wait/49.png",
+  "wait/50.png",
+  "wait/51.png",
+  "wait/52.png",
+  "wait/53.png",
+  "wait/54.png",
+  "wait/55.png",
+  "wait/56.png",
+  "wait/57.png",
+  "wait/58.png",
+  "wait/59.png",
+  "wait/60.png",
+  "wait/61.png",
+  "wait/62.png",
+  "wait/63.png",
+  "wait/64.png",
+  "wait/65.png",
+  "wait/66.png",
+  "wait/67.png",
+  "wait/68.png",
+  "wait/69.png",
+  "wait/70.png",
+  "wait/71.png",
+  "wait/72.png",
+  "wait/73.png",
+  "wait/74.png",
+  "wait/75.png",
+  "wait/76.png",
+]
+scales."1.5".hotspot = [9, 8]
+scales."2".hotspot = [12, 11]
+scales."3".hotspot = [18, 16]
+
+[cursors.text]
+hotspot = [6, 11]
+scales."1.5".hotspot = [7, 16]
+scales."2".hotspot = [9, 21]
+scales."3".hotspot = [17, 33]
+scales."4".hotspot = [23, 43]
+
+[cursors.not-allowed]
+hotspot = [15, 15]
+scales."1.5".hotspot = [24, 24]
+scales."2".hotspot = [32, 32]
+scales."3".hotspot = [48, 48]
+scales."4".hotspot = [64, 64]
+
+[cursors.ns-resize]
+hotspot = [5, 12]
+scales."1.5".hotspot = [8, 18]
+scales."2".hotspot = [11, 24]
+scales."3".hotspot = [16, 36]
+scales."4".hotspot = [21, 47]
+
+[cursors.ew-resize]
+hotspot = [12, 5]
+scales."1.5".hotspot = [18, 8]
+scales."2".hotspot = [24, 11]
+scales."3".hotspot = [36, 16]
+scales."4".hotspot = [47, 21]
+
+[cursors.nwse-resize]
+hotspot = [8, 8]
+scales."3".hotspot = [25, 25]
+scales."4".hotspot = [33, 33]
+
+[cursors.nesw-resize]
+hotspot = [8, 8]
+scales."3".hotspot = [25, 25]
+scales."4".hotspot = [33, 33]
+
+[cursors.move]
+hotspot = [15, 15]
+scales."1.5".hotspot = [23, 23]
+scales."2".hotspot = [32, 32]
+scales."3".hotspot = [48, 48]
+scales."4".hotspot = [66, 64]
+
+[cursors.pointer]
+hotspot = [5, 1]
+scales."1.5".hotspot = [9, 2]
+scales."2".hotspot = [12, 3]
+scales."3".hotspot = [18, 5]
+scales."4".hotspot = [25, 7]
+
+[cursors.crosshair]
+hotspot = [15, 16]
+scales."1.5".hotspot = [22, 24]
+scales."2".hotspot = [31, 32]
+scales."3".hotspot = [46, 49]
+scales."4".hotspot = [63, 65]
+
+[cursors.pen]
+hotspot = [0, 0]
+target.windows = "pen"
+target.xcursor = "pencil"
+
+[cursors.up-arrow]
+hotspot = [7, 2]
+target.windows = "up-arrow"
+target.xcursor = "up-arrow"
+scales."1.5".hotspot = [10, 2]
+scales."2".hotspot = [14, 3]
+scales."3".hotspot = [22, 4]
+scales."4".hotspot = [29, 5]

@@ -1,0 +1,54 @@
+version = 1
+SPDX-PackageName = "mkcursor-contrib"
+SPDX-PackageDownloadLocation = "https://github.com/itisrazza/mkcursor-contrib"
+
+# Notes, scripts and configuration written for this repository as a whole.
+[[annotations]]
+path = ["README.md", "REUSE.toml", ".gitignore", "scripts/**"]
+precedence = "aggregate"
+SPDX-FileCopyrightText = "2026 Rareș Nistor"
+SPDX-License-Identifier = "CC0-1.0"
+
+# Each set's folder follows the set's licence, including its README,
+# mkcursor.toml and preview.
+
+# Posy's Cursor, from http://www.michieldb.nl/other/cursors
+[[annotations]]
+path = "posy/**"
+precedence = "override"
+SPDX-FileCopyrightText = "2018-2026 Michiel de Boer (Posy)"
+SPDX-License-Identifier = "CC-BY-NC-4.0"
+
+[[annotations]]
+path = ["posy/**/README.md", "posy/**/mkcursor.toml"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2018-2026 Michiel de Boer (Posy)", "2026 Rareș Nistor"]
+SPDX-License-Identifier = "CC-BY-NC-4.0"
+
+# Modern XP cursors, vendored from
+# https://github.com/na0miluv/modernXP-cursor-theme at daaff8f5b0095900b45baf88d230dfc4430bf342
+[[annotations]]
+path = "na0miluv/windows-xp-hd/**"
+precedence = "override"
+SPDX-FileCopyrightText = ["2025 Naomi (na0miluv)", "2025 nlburgin"]
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+[[annotations]]
+path = ["na0miluv/windows-xp-hd/README.md", "na0miluv/windows-xp-hd/mkcursor.toml"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2025 Naomi (na0miluv)", "2025 nlburgin", "2026 Rareș Nistor"]
+SPDX-License-Identifier = "GPL-3.0-or-later"
+
+# KDE Classic cursors, vendored from
+# https://github.com/na0miluv/kde-classic-cursors at 5806506fca21640de7f522050a598e6766b0b38d
+[[annotations]]
+path = "na0miluv/kde-classic-hd/**"
+precedence = "override"
+SPDX-FileCopyrightText = ["2023 AlexyBot (na0miluv)", "2023 Marco Rebhan"]
+SPDX-License-Identifier = "CC0-1.0"
+
+[[annotations]]
+path = ["na0miluv/kde-classic-hd/README.md", "na0miluv/kde-classic-hd/mkcursor.toml"]
+precedence = "override"
+SPDX-FileCopyrightText = ["2023 AlexyBot (na0miluv)", "2023 Marco Rebhan", "2026 Rareș Nistor"]
+SPDX-License-Identifier = "CC0-1.0"
