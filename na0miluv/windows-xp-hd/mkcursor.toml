@@ -1,3 +1,4 @@
+version = 0
 name = "Modern XP"
 author = "Naomi (na0miluv)"
 license = "GPL-3.0-or-later"
@@ -121,33 +122,33 @@ hotspot = [3, 4]
 
 [cursors.right_ptr]
 hotspot = [13, 5]
-platform.freedesktop = "right-ptr"
+target.xcursor = "right-ptr"
 
 [cursors.center-ptr]
 hotspot = [9, 5]
-platform.freedesktop = "center-ptr"
+target.xcursor = "center-ptr"
 
 [cursors.x-cursor]
 hotspot = [14, 14]
-platform.freedesktop = "x-cursor"
+target.xcursor = "x-cursor"
 
 [cursors.up-arrow]
 hotspot = [9, 5]
-platform.freedesktop = "up-arrow"
-platform.windows = "up-arrow"
+target.xcursor = "up-arrow"
+target.windows = "up-arrow"
 
 [cursors.down-arrow]
 hotspot = [9, 22]
-platform.freedesktop = "down-arrow"
+target.xcursor = "down-arrow"
 
 [cursors.left-arrow]
 hotspot = [4, 13]
-platform.freedesktop = "left-arrow"
+target.xcursor = "left-arrow"
 
 [cursors.right-arrow]
 hotspot = [21, 13]
-platform.freedesktop = "right-arrow"
+target.xcursor = "right-arrow"
 
 [cursors.handwriting]
 hotspot = [3, 3]
-platform.windows = "pen"
+target.windows = "pen"

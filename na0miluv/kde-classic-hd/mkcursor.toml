@@ -1,3 +1,4 @@
+version = 0
 name = "KDE Classic HD"
 author = "AlexyBot (na0miluv), Marco Rebhan"
 license = "CC0-1.0"
@@ -121,30 +122,30 @@ hotspot = [6, 6]
 
 [cursors.right_ptr]
 hotspot = [9, 2]
-platform.freedesktop = "right-ptr"
+target.xcursor = "right-ptr"
 
 [cursors.center_ptr]
 hotspot = [12, 6]
-platform.freedesktop = "center-ptr"
+target.xcursor = "center-ptr"
 
 [cursors.x-cursor]
 file = "wayland-cursor.svg"
 hotspot = [12, 12]
-platform.freedesktop = "x-cursor"
+target.xcursor = "x-cursor"
 
 [cursors.up-arrow]
 file = "center_ptr.svg"
 hotspot = [12, 6]
-platform.freedesktop = "up-arrow"
+target.xcursor = "up-arrow"
 
 [cursors.down-arrow]
 hotspot = [12, 19]
-platform.freedesktop = "down-arrow"
+target.xcursor = "down-arrow"
 
 [cursors.left-arrow]
 hotspot = [6, 12]
-platform.freedesktop = "left-arrow"
+target.xcursor = "left-arrow"
 
 [cursors.right-arrow]
 hotspot = [19, 12]
-platform.freedesktop = "right-arrow"
+target.xcursor = "right-arrow"

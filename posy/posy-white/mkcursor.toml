@@ -1,3 +1,4 @@
+version = 0
 name = "Posy's Cursor"
 author = "Michiel de Boer (Posy)"
 license = "CC-BY-NC-4.0"
@@ -239,13 +240,13 @@ scales."4".hotspot = [63, 65]
 
 [cursors.pen]
 hotspot = [0, 0]
-platform.windows = "pen"
-platform.freedesktop = "pencil"
+target.windows = "pen"
+target.xcursor = "pencil"
 
 [cursors.up-arrow]
 hotspot = [7, 2]
-platform.windows = "up-arrow"
-platform.freedesktop = "up-arrow"
+target.windows = "up-arrow"
+target.xcursor = "up-arrow"
 scales."1.5".hotspot = [10, 2]
 scales."2".hotspot = [14, 3]
 scales."3".hotspot = [22, 4]
